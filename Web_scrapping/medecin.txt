@@ -1,0 +1,486 @@
+"AMMAR FOURATI Manel" "Neurologie" "Médecin de Libre Pratique" "Avenue combattant supreme" "73468875" 
+"BEN FADHEL BOUAYED Sana" "Gynécologie obstétrique" "Médecin de Libre Pratique" "Rue ibn el jazzar immeuble avicenne" "73229923" 
+"ACHECHE Malek" "Médecine générale" "Médecin à l'étranger" " " " " 
+"ADBI Hajer" "Médecine générale" "Médecin de Libre Pratique" "Résidence "La Belle de Carthage" BureauA3-3, 3éme étage, Jardin de Carthage" "71433800" 
+"ATTOINI Amal" "Biologie médicale option parasitologie" "Médecin de Libre Pratique" "14, bis Avenue de France 1ér étage" "78450436" 
+"BEN NASR MOATEMRI Hichem" "Oto-rhino-laryngologie" "Médecin de Libre Pratique" "Av.L.senghor imm.Ben Saad" "73227884" 
+"BEN SALEM BEN SAAD Meriem" "Néphrologie" "Médecin Hospitalo-Universitaire" "hôpital fattouma bourguiba" " " 
+"DAOUAS DANNAOUI Asma" "Médecine générale" "Médecin Sans Activité" " " " " 
+"DERDABI GAMRA Nawal" "Pédiatrie" "Médecin de Libre Pratique" "immobilière Médicale bd 14 janvier" "73240550" 
+"EL AMRI GRIBAA Ikram" "Dermatologie" "Médecin de Libre Pratique" "31, avenue léopold senghor imm. El wifek" "73228300" 
+
+
+
+
+
+
+
+
+
+
+"EZZAAIRI LAROUSSI Nesrine" "Imagerie médicale" "Médecin Contractuel" "Centre Ibn Khaldoun" " " 
+"GRAJA CHENIOUR Sameh" "Endocrinologie" "Médecin Sans Activité" " " " " 
+"HACHFI BEN MABROUK Haifa" "Rhumatologie" "Médecin de la Santé Publique" "Hôpital Taher Sfar" " " 
+"KAMMOUN FAKHFAKH Wafa El Bahia" "Oto-rhino-laryngologie" "Médecin de Libre Pratique" " " "74400044" 
+"MELAYAH FETOUI Salma" "Médecine générale" "Résident[e]" " " " " 
+"MELLASSI HAMMAMI Refka" "Gynécologie obstétrique" "Médecin de Libre Pratique" "Avenue Ibn El Aghleb" "77237449" 
+"MELLOULI Ameni" "Médecine générale" "Résident[e]" " " " " 
+"M'HAMDI Ghada" "Maladies infectieuses" "Médecin Sans Activité" " " " " 
+"MROZOVA ep LAABIDI Lioudmila NICOLAYVNA" "Médecine générale" "Médecin Salarié" "Polyclinique c.n.s.s" "76640650" 
+"NASSIB Naceur" "Médecine générale" "Médecin de Libre Pratique" "Rue kais ibnou saida cité riadh" "73306431" 
+
+
+
+
+
+
+
+
+
+
+"FREDJ Hajer" "Maladies infectieuses" "Médecin Sans Activité" " " " " 
+"KOSSENTINI Najla" "sans spécialité" "Médecin de Libre Pratique" "32, Avenue Habib Bourguiba 1er étage" "71 297 879" 
+"KSENTINI EP ALOULOU Amal" "Oto-rhino-laryngologie" "Médecin de Libre Pratique" ""Vita Médical" Route de Bizerte N°126 El Bassatine 3 -2ème étage Bureau N°8" " " 
+"AALI Tarek" "Gynécologie obstétrique" "Médecin de Libre Pratique" ""immeuble trabelsi" avenue de la liberté 1er étage app.4" "98452587" 
+"AANES EP JELLALI Imen" "Psychiatrie" "Médecin de la Santé Publique" "Hôpital Régional Ksar Helal" " " 
+"AARABE ZARGOUNI Aicha" "Médecine générale" "Médecin de Libre Pratique" "Clinique d'hémodialyse Cité Habib- Rue Pont Trajan" "78 45 20 97" 
+"ABADA Dhouha" "Pneumologie" "Médecin de Libre Pratique" " " " " 
+"ABADA Dhia" "Médecine générale" "Médecin de la Santé Publique" "Groupement de santé de base" "76453400" 
+"ABADA Ghassen" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABADA ZENDAH Olfa" "Gynécologie obstétrique" "Médecin de Libre Pratique" "Place du Magreb Arabe" "73203222" 
+
+
+
+
+
+
+
+
+
+
+"ABADI Akram" "Médecine générale" "Médecin de Libre Pratique" "route principale devant l'école primaire" " " 
+"ABADIR Heni" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABAIDI Narjes" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABAIDI Bilel" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABAOUB Mouna" "Médecine générale" "Médecin de la Santé Publique" "Hôpital de Circonscription Sened" " " 
+"ABASSI Emir Omar" "Anesthésie réanimation" "Médecin à l'étranger" " " " " 
+"ABASSI Sami" "Anesthésie réanimation" "Médecin de Libre Pratique" "Avenue de La Bourse" "78228900" 
+"ABASSI Meher" "Anesthésie réanimation" "Médecin de Libre Pratique" "Clinique Jugurtha Rue du docteur Salah Majed" "78 20 26 11 fax 78 20 41 15" 
+"ABASSI Amine" "Imagerie médicale" "Médecin de Libre Pratique" ""elyes center" cabinet n°211- avenue habib bourguiba" "29419388" 
+"ABASSI Chedly" "Cardiologie" "Médecin de Libre Pratique" "31, avenue habib bourguiba et 2, rue de paris app.A3- 1er étage" "79486486" 
+
+
+
+
+
+
+
+
+
+
+"ABASSI Boutheina" "Chirurgie générale" "Inscrit sans-activité" " " " " 
+"ABASSI Rim" "Médecine générale" "Résident[e]" " " " " 
+"ABASSI Emna" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABASSI Leila" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABASSI Intissar" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABASSI Ramla" "Médecine générale" "Médecin de la Santé Publique" "Hôpital Régional Sajnane" " " 
+"ABASSI Oula" "Médecine générale" "Médecin à l'étranger" " " " " 
+"ABASSI Olfa" "Psychiatrie" "Médecin à l'étranger" " " " " 
+"ABASSI Mariem" "Gynécologie obstétrique" "Médecin de Libre Pratique" "28, rue mosbah jarbou" "71870852" 
+"ABASSI MAMOGHLI Beya Samia" "Médecine générale" "Médecin de Libre Pratique" "8, rue de l'aéroport dar fadhal" "71563572" 
+
+
+
+
+
+
+
+
+
+
+"ABASSI SAADAOUI Sondes" "Médecine générale" "Médecin de la Santé Publique" "HOPITAL CIRCONSCRIPTION FERIANA Adresse: Avenue Habib BOURGUIBA. 1240 FERIANA KASSERINE" " " 
+"ABAYED Amal" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABAZA Jamel" "Anesthésie réanimation" "Médecin Sans Activité" "clinique "Eiiaya Al Hasana"" " " 
+"ABAZA Hajer" "Médecine générale" "Médecin de la Santé Publique" "Institut salah azaiez" " " 
+"ABAZA Halima" "Médecine générale" "Médecin de la Santé Publique" "L'hôpital local de Beni Khedache" " " 
+"ABBADI Anis" "Médecine générale" "Résident[e]" " " " " 
+"ABBASSI Imed" "Chirurgie générale" "Médecin de la Santé Publique" "Hôpital Habib Bouguatfa" " " 
+"ABBASSI Ammar" "Médecine générale" "Médecin de Libre Pratique" "n 10 rue Mohamed Maarouf Imm. Chahtoura" " " 
+"ABBASSI Hatem" "Chirurgie orthopédique et traumatologique" "Médecin Hospitalo-Universitaire" "Hôpital charles nicolle" " " 
+"ABBASSI Rabah" "Médecine générale" "Médecin de Libre Pratique" "Avenue 18 Janvier Immeuble El Amen" "98871901" 
+
+
+
+
+
+
+
+
+
+
+"ABBASSI Riadh" "Médecine générale" "Médecin de Libre Pratique" "Boulevard de l'environnement résidence béjaoui app.N°1" "97621081" 
+"ABBASSI Nabila" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBASSI Imen Mariem" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBASSI Sami" "Médecine générale" "Médecin de la Santé Publique" "CNAM SIDI BOUZID" " " 
+"ABBASSI Ali" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBASSI BAKIR Dajla" "Imagerie médicale" "Retraité[e]" " " " " 
+"ABBASSI EP FEKIH Hela" "Médecine générale" "Médecin à l'étranger" " " " " 
+"ABBES Zoubair" "Anesthésie réanimation" "Médecin à l'étranger" " " " " 
+"ABBES Maher" "Anesthésie réanimation" "Médecin de Libre Pratique" "14, avenue amine rihani" "98354974" 
+"ABBES Mohamed Fehmi" "Cardiologie" "Médecin de la Santé Publique" "HOPITAL REGIONAL ZAGHOUAN Avenue de l'Environnement 1100, ZAGHOUAN" " " 
+
+
+
+
+
+
+
+
+
+
+"ABBES Imed" "Chirurgie générale" "Médecin de la Santé Publique" " " "74880031" 
+"ABBES Riadh" "Médecine générale" "Médecin Conseil" " " "74403512" 
+"ABBES ILEF" "Médecine générale" "Résident[e]" " " " " 
+"ABBES Haythem" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBES Najib" "Médecine générale" "Retraité[e]" " " "74241511" 
+"ABBES Khalil" "Neurologie" "Médecin de Libre Pratique" "avenue habib bourguiba imm baklouti 1etg sidu bouzid" " " 
+"ABBES Faouzi" "Ophtalmologie" "Médecin de Libre Pratique" "Imm ribat el medina etg 1 esc b n° 106 bab jebli" "74402020" 
+"ABBES Chiheb" "Médecine générale" "Médecin Sans Activité" "route manzel cheker km 4" " " 
+"ABBES Ibtissem" "Médecine générale" "Médecin de la Santé Publique" "hôpital fatouma bourguiba" " " 
+"ABBES Mejdi" "Médecine générale" "Médecin du Travail" "Groupement de médecine du travail de Gouvernorat de sousse" "73820195-73820196-73820197" 
+
+
+
+
+
+
+
+
+
+
+"ABBES Hafedh" "Médecine générale" "Médecin de Libre Pratique" " " "74401899" 
+"ABBES Mohamed Habib" "Médecine générale" "Médecin de Libre Pratique" "Avenue yasser arafat gpi" "98319480" 
+"ABBES Walid" "Médecine générale" "Résident[e]" " " " " 
+"ABBES Malek" "Médecine générale" "Médecin Sans Activité" "Rue Farhat Hached" "94894555" 
+"ABBES Sarah" "Médecine générale" "Médecin de la Santé Publique" "Hôpital régional Jendouba" "78603600" 
+"ABBES Abdelhamid" "Médecine générale" "Médecin Administratif" "Direction régionale de la santé publique" "72719422" 
+"ABBES Wafa" "Psychiatrie" "Médecin Sans Activité" " " " " 
+"ABBES Mouna" "Psychiatrie" "Résident[e]" " " " " 
+"ABBES Leila" "Gynécologie obstétrique" "Résident[e]" "Hôpital farhat hached" "73221411" 
+"ABBES Zaieneb" "Médecine de Famille" "Médecin de Libre Pratique" "rte de tunis km 3 dar attabib etg 3 app 4" "20217233" 
+
+
+
+
+
+
+
+
+
+
+"ABBES Leila" "Gynécologie obstétrique" "Résident[e]" "Hôpital farhat hached" "73221411" 
+"ABBES Zaieneb" "Médecine de Famille" "Médecin de Libre Pratique" "rte de tunis km 3 dar attabib etg 3 app 4" "20217233" 
+"ABBES Mouadh" "Médecine de Famille" "Médecin de Libre Pratique" "27 Avenue de la liberté" "50806525" 
+"ABBES Mariam" "Médecine de Famille" "Inscrit sans-activité" " " " " 
+"ABBES Mahrez" "Médecine générale" "Médecin de la Santé Publique" "Direction régionale de la santé Unité régionale de réhabilitation" " " 
+"ABBES Manel" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBES Nizar" "Médecine générale" "Médecin Contractuel" "Centre de Thalasso Mahdia palace" " " 
+"ABBES Noureddine" "Médecine générale" "Médecin Hôspitalo Sanitaire" "Hôpital Charles Nicolle" " " 
+"ABBES BEL HAJ Monia" "Néphrologie" "Médecin de la Santé Publique" "HOPITAL REGIONAL HABIB BOUGATFA BIZERTE Rue 13 Août 7000, BIZERTE" " " 
+"ABBES BEN HADJ HAMOUDA Thouraya" "Médecine générale" "Médecin de Libre Pratique" "Avenue Taieb Mhiri" "76420029" 
+
+
+
+
+
+
+
+
+
+
+"ABBES FEKI Imen" "Anatomie et cytologie pathologique" "Médecin de la Santé Publique" "INSTITUT SALAH AZAIEZ DE CANCEROLOGIE BD DU 9 AVRIL , Tunisie" " " 
+"ABBES HEDHILI Amel" "Médecine générale" "Médecin de la Santé Publique" "Hôpital de circonscription chebba" " " 
+"ABBES BACCAR Rym" "Imagerie médicale" "Médecin de Libre Pratique" "02, rue 1er juin" "70381999" 
+"ABBES BEN MBAREK Amira" "Médecine générale" "Médecin de la Santé Publique" "Hôpital de circonscription d'Ennadhour" " " 
+"ABBES EP BEN REGAYA Zeineb" "Gynécologie obstétrique" "Médecin de Libre Pratique" "Immeuble "mtar", avenue ibn khaldoun 2ème étage bureau n°5" "72296623" 
+"ABBES EP GHARBI Manel" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBES EP KHEMAKHEM OLFA" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBES EP REGUIGUI Saida" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABBES GHORBEL Zeineb Salma" "Pédo psychiatrie" "Médecin Hospitalo-Universitaire" "Hôpital razi" " " 
+"ABBES MAKNI Karima" "Anatomie et cytologie pathologique" "Médecin de Libre Pratique" " " "74417200" 
+
+
+
+
+
+
+
+
+
+
+"ABBES TRIKI Farah" "Dermatologie" "Médecin de Libre Pratique" "Rue Aziza Othmana, Mutuelle Ville" "29 05 55 08" 
+"ABBES-ABBES Najoua" "Médecine générale" "Médecin de la Santé Publique" "Hopital régional skhira 3050" " " 
+"ABBES-HACHICHA Hend" "Médecine générale" "Médecin Hospitalo-Universitaire" "HOPITAL UNIVERSITAIRE HABIB BOURGUIBA" "74451660" 
+"ABBES-KRICHEN Nadia" "Médecine générale" "Médecin de Libre Pratique" "Rte mahdia km 6 rue cheikh sallemi n°22" " " 
+"ABBESSI Ibtissem" "Médecine générale" "Médecin Sans Activité" "Hopital Fattouma Bourguiba" " " 
+"ABBES-SLIMI Samira" "Dermatologie" "Médecin de Libre Pratique" " " "74435399" 
+"ABBOUD Aymen" "Dermatologie" "Médecin Sans Activité" " " " " 
+"ABBOUD Ramzi" "Médecine générale" "Médecin de Libre Pratique" "Rue mongi slim" "31520322" 
+"ABBOUDI Sleh" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABBOUZ Nacef" "Médecine générale" "Médecin de Libre Pratique" "31, avenue asdrubal" "71762805" 
+
+
+
+
+
+
+
+
+
+
+"ABBOUZ Abdelmajid" "Médecine générale" "Médecin de Libre Pratique" "50, rue 4020 mellassine" "71399363" 
+"ABCHA Farouk" "Cardiologie" "Médecin Sans Activité" " " " " 
+"ABCHA Houneida" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABCHA Sirine" "Médecine générale" "Résident[e]" " " " " 
+"ABCHA Oussama" "Chirurgie orthopédique et traumatologique" "Médecin Sans Activité" " " " " 
+"ABCHA M'hamed" "Médecine générale" "Médecin de Libre Pratique" "Centre de Dialyse du sud, Rue 1er Mai Cité Ksiksi - Médenine" "75640392" 
+"ABD MOULAH Sofiene" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABD MOULEH Amal" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABDA Fadhel" "Anesthésie réanimation" "Médecin Sans Activité" " " " " 
+"ABDA EP KHLIF Hind" "Médecine générale" "Médecin Sans Activité" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDALHADI Nidal" "Médecine générale" "Médecin Conventionné" "Hôpital Universitaire" " " 
+"ABDALLAH Mohamed Hakim" "Anesthésie réanimation" "Résident[e]" " " " " 
+"ABDALLAH Kais" "Imagerie médicale" "Médecin de Libre Pratique" "Rue Ibn el jazzar" "73211175" 
+"ABDALLAH Noureddine" "Imagerie médicale" "Médecin de Libre Pratique" "12, avenue mongi slim" "75273906" 
+"ABDALLAH Foued" "Imagerie médicale" "Médecin Hospitalo-Universitaire" ""service radiologie" hôpital mahmoud el matri" " " 
+"ABDALLAH Wajih" "Cardiologie" "Directeur Médical" "cite el ouroud imm zouhour APP 06 ETG 2 SIDI BOUZID" " " 
+"ABDALLAH Mohamed" "Médecine générale" "Médecin de la Santé Publique" "Centre de Santé de Base" " " 
+"ABDALLAH Sahar" "Médecine générale" "Résident[e]" " " " " 
+"ABDALLAH Sami" "Médecine générale" "Médecin de la Santé Publique" "Direction Régionale de la Santé" " " 
+"ABDALLAH Asma" "Médecine générale" "Médecin Sans Activité" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDALLAH Anouer" "Médecine physique, rééducation et réadaptation fonctionnelle" "Médecin Sans Activité" " " " " 
+"ABDALLAH M'hamed" "Médecine générale" "Médecin de la Santé Publique" "Service d'urologie hôpital la rabta" " " 
+"ABDALLAH Imene" "Médecine générale" "Médecin de la Santé Publique" "Hôpital de circonscription Souk Lhad" " " 
+"ABDALLAH Mohamed" "Médecine générale" "Médecin Conseil" "Caisse nationale d'assurance maladie Rue 18 janvier" "78442250" 
+"ABDALLAH Farah" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABDALLAH Mohamed" "Médecine générale" "Médecin de Libre Pratique" "03, Rue de la Connaissance" " " 
+"ABDALLAH Seifeddine" "Médecine générale" "Délégué Médical" " " " " 
+"ABDALLAH Mohamed Wahab" "Gynécologie obstétrique" "Médecin Sans Activité" " " " " 
+"ABDALLAH Ezzeddine" "Gynécologie obstétrique" "Médecin de Libre Pratique" "Avenue habib bourguiba" "73610688" 
+"ABDALLAH Amir" "Imagerie médicale" "Médecin de Libre Pratique" "clinique NOUR" " " 
+
+
+
+
+
+
+
+
+
+
+"ABDALLAH Sabrine" "Médecine de Famille" "Médecin Sans Activité" " " " " 
+"ABDALLAH Badi" "Médecine du travail" "Médecin du Travail" "Groupement de médecine de travail de gouvernorat de monastir" " " 
+"ABDALLAH ABDELKEFI Meya Rym" "Médecine interne" "Médecin Hospitalo-Universitaire" "Hôpital Régional Ben Arous" " " 
+"ABDALLAH KHODJA Smaine" "Médecine générale" "Médecin de Libre Pratique" "6, rue libéria" " " 
+"ABDAOUI Mouna" "Ophtalmologie" "Médecin Sans Activité" " " " " 
+"ABDEAALI ATALLAH Zein El Imene" "Gastro-entérologie" "Médecin de la Santé Publique" "Hôpital des forces de sécurité de l' intérieur" " " 
+"ABDEDAIEM Sonda" "Médecine générale" "Médecin Sans Activité" " " "27899000" 
+"ABDEDAIEM Nizar" "Chirurgie neurologique" "Médecin de Libre Pratique" "Cité les Pins" "98 30 90 47" 
+"ABDEDAIMI REBAI Rakia" "Médecine générale" "Médecin de la Santé Publique" "Groupement de santé de base" " " 
+"ABDEL ILEH Chiheb" "Médecine générale" "Résident[e]" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELAALI Mohamed Ali" "Chirurgie plastique réparatrice et esthétique" "Médecin de Libre Pratique" ""kamoun medical center" immeuble yasmine boulevard de l'ere nouvelle bloc b 6ème étage app.B.6.4" "70831031" 
+"ABDELAALI Mohamed Nebil" "Cardiologie" "Médecin de Libre Pratique" "Avenue hédi chaker" "71977016" 
+"ABDELAALI AYADI Alya" "Pédiatrie" "Médecin de la Santé Publique" "Hôpital d'enfants Béchir Hamza de Tunis" " " 
+"ABDELALI Mabrouk" "Imagerie médicale" "Résident[e]" " " " " 
+"ABDELALI Mouna" "Médecine générale" "Médecin de la Santé Publique" "Hôpital sahloul" " " 
+"ABDELALI Mohamed" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELAOUI Nada" "Médecine de Famille" "Médecin Contractuel" "20,22,24 Rue Aziza Othmana" " " 
+"ABDELATI HERGLI Salwa" "Gastro-entérologie" "Médecin de Libre Pratique" "rue 14 janvier 2011" " " 
+"ABDELAZIZ Amor" "Médecine générale" "Médecin à l'étranger" " " " " 
+"ABDELAZIZ Maroua" "Médecine générale" "Résident[e]" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELAZIZ Maroua" "Spécialiste en médecine de famille" "Médecin de la Santé Publique" "Hôpital de circonscription" " " 
+"ABDELBAKI Fayçal" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELBARI Marwa" "Médecine générale" "Médecin Hospitalo-Universitaire" "Hopital Farhat Hached" " " 
+"ABDELGHAFFAR Wafa" "Psychiatrie" "Médecin Hospitalo-Universitaire" "Hôpital Mongi Slim" " " 
+"ABDELGHANI Mourad Ibrahim" "Médecine générale" "Médecin de Libre Pratique" "avenue de Palestine" " " 
+"ABDELGHANI Ahmed" "Pneumologie" "Médecin Hospitalo-Universitaire" "Hopital Universitaire Farhat Hached" " " 
+"ABDELGHENI Abdellatif" "Médecine générale" "Médecin de Libre Pratique" "Cité des Professeurs clinique d'hémodialyse" "78562380" 
+"ABDELHADI Walid" "Ophtalmologie" "Médecin de Libre Pratique" "rue mendes france 2ème étage" "98218878" 
+"ABDELHAFIDH Khoubeyb" "Anesthésie réanimation" "Médecin Sans Activité" " " " " 
+"ABDELHAFIDH Chokri" "Gastro-entérologie" "Médecin à l'étranger" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELHAFIDH Youssef" "Imagerie médicale" "Médecin de Libre Pratique" "Avenue Habib Bourguiba" " " 
+"ABDELHAFIDH Jaafar" "Médecine générale" "Médecin de Libre Pratique" "108, Avenue Abou el Kacem Echebbi" "76454669" 
+"ABDELHAK Melek" "Médecine générale" "Médecin à l'étranger" "Avenue des Etats Unis d'Amérique 1er étage" " " 
+"ABDELHAK Mouldi" "Médecine générale" "Retraité[e]" " " " " 
+"ABDELHAK BAHRI Anissa" "Ophtalmologie" "Médecin de Libre Pratique" "75, avenue salammbo" "71211213" 
+"ABDELHALIMOVA CHERNI Louisa" "Cardiologie" "Médecin de Libre Pratique" "Ain Mnakh Immeuble Aya" "78 20 59 47" 
+"ABDELHAMID Ferdawes" "Médecine de Famille" "Résident[e]" " " " " 
+"ABDELHAMID Walid" "Imagerie médicale" "Médecin de Libre Pratique" "Avenue Libye immeuble belaiba" "73634333" 
+"ABDELHEDI Ahmed" "Anesthésie réanimation" "Médecin Sans Activité" " " " " 
+"ABDELHEDI Mohamed" "Anesthésie réanimation" "Médecin de Libre Pratique" " " "74620375" 
+
+
+
+
+
+
+
+
+
+
+"ABDELHEDI Cherif" "Chirurgie générale" "Médecin de Libre Pratique" "Complexe Médical "l'Elysée" - 1er étage -Bureau N°2" "75691799" 
+"ABDELHEDI Moncef" "Médecine générale" "Médecin de Libre Pratique" " " "74431519" 
+"ABDELHEDI Jihene" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELHEDI Adlene" "Médecine générale" "Médecin de Libre Pratique" "rte gremda km 3.5 sidi abbes sfax" "74490008" 
+"ABDELHEDI Haykel" "Médecine interne" "Médecin Hospitalo-Universitaire" "Hôpital razi" " " 
+"ABDELHEDI Hatem" "Ophtalmologie" "Médecin de Libre Pratique" "22 bis, avenue habib thameur le passage" "71335525" 
+"ABDELHEDI Chiraz" "Ophtalmologie" "Médecin Sans Activité" " " " " 
+"ABDELHEDI Anis" "Chirurgie neurologique" "Médecin Hospitalo-Universitaire" "hopital habib bourguiba service neuro chirurgie" "53818030" 
+"ABDELHEDI Oussema" "Chirurgie orthopédique et traumatologique" "Médecin Sans Activité" " " " " 
+"ABDELHEDI Hajer" "Médecine générale" "Résident[e]" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELHEDI Radhouane" "Médecine générale" "Médecin de Libre Pratique" " " "74404610" 
+"ABDELHEDI Amir" "Médecine générale" "Médecin de la Santé Publique" "Le Centre Régional de Transfusion Sanguine" " " 
+"ABDELHEDI Nour" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELHEDI Haykel" "Médecine générale" "Médecin Contractuel" "Hôpital Régional Le Kef" " " 
+"ABDELHEDI Alaeddine" "Médecine générale" "Inscrit sans-activité" " " " " 
+"ABDELHEDI Mouty" "Stomatologie et chirurgie maxillo-faciale" "Médecin de Libre Pratique" "Résidence les jasmins bloc g app.7" "71880378" 
+"ABDELHEDI Mahdi" "Spécialiste en médecine de famille" "Médecin de Libre Pratique" "RTE MAHDIA KM 30 AMRA" " " 
+"ABDELHEDI Amine" "Spécialiste en médecine de famille" "Médecin Sans Activité" " " " " 
+"ABDELHEDI HAMMAMI Sonia" "Médecine générale" "Médecin de Libre Pratique" "Avenue de Carthage- Jardin de Carthage" "97 54 57 46" 
+"ABDELHEDI BEN MESSAOUD Fatma" "Médecine générale" "Médecin Hospitalo-Universitaire" "Hôpital Hedi Chaker" " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELHEDI EP BEN SALAH Chadha El Ward" "Gynécologie obstétrique" "Médecin de Libre Pratique" "rte gremda km 3 imm ettabib etg 3 app v32" " " 
+"ABDELHEDI EZZINE Jihed" "Médecine générale" "Médecin à l'étranger" " " " " 
+"ABDELHEDI HACHICHA Imen" "Rhumatologie" "Médecin de la Santé Publique" "CENTRE INTEREMEDIAIRE SAKIET EDDAIER SFAX" "99415537" 
+"ABDELHEDI HADDAR Sameh" "Biologie médicale option microbiologie" "Médecin de Libre Pratique" "avenue taieb mhiri devant l'ecole ibn mandhour regueb sidi bouzid" "76640101" 
+"ABDELHEDI MAALEJ Nadia" "Médecine générale" "Médecin Conseil" "POLYCLINIQUE CNSS SFAX" " " 
+"ABDELHEDI-OUALI Souhaila" "Médecine générale" "Médecin de Libre Pratique" "Rte de l'aéroport km 2.5 markez kamoun" "74666117" 
+"ABDELHEDI-ZOUARI Sabah" "Médecine générale" "Médecin de la Santé Publique" "hopital regional jebeniana" "74266243" 
+"ABDELJAOUAD Kamel" "Gastro-entérologie" "Médecin à l'étranger" " " " " 
+"ABDELJAOUAD Samir" "Médecine générale" "Retraité[e]" " " " " 
+"ABDELJAOUAD Mohamed" "Médecine générale" "Médecin à l'étranger" " " " " 
+
+
+
+
+
+
+
+
+
+
+"ABDELJAOUED Monia" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELJAOUED Samir" "Médecine générale" "Médecin Contrôleur" "Ministère de la santé publique" " " 
+"ABDELJELIL Meriam" "Médecine générale" "Résident[e]" " " " " 
+"ABDELJELIL Aymen" "Médecine générale" "Médecin Hospitalo-Universitaire" "Hopital Universitaire Ibn El Jazzar" " " 
+"ABDELJELIL Oumaya" "Médecine de Famille" "Résident[e]" " " " " 
+"ABDELKADER Chokri" "Médecine générale" "Médecin de la Santé Publique" "Groupement de sante du base" " " 
+"ABDELKADER Mohamed Nejib" "Médecine générale" "Médecin de la Santé Publique" "Hôpital tebourba" " " 
+"ABDELKADER BACCAR Mariem" "Médecine générale" "Médecin de la Santé Publique" "Plyclinique cnss el omrane" "71896144" 
+"ABDELKAFI Mohamed Taha" "Chirurgie générale" "Médecin Hospitalo-Universitaire" "hôpital tahar sfar" " " 
+"ABDELKAFI Sabeh" "Médecine générale" "Médecin à l'étranger" " " "74452656" 
+
+
+
+
+
+
+
+
+
+
+"ABDELKAFI Ahmed" "Ophtalmologie" "Médecin de Libre Pratique" "Av Habib Bourguiba Etg 1" "76626830" 
+"ABDELKAFI Anouar" "Oto-rhino-laryngologie" "Médecin de Libre Pratique" " " "74296296" 
+"ABDELKAFI Malika" "Médecine générale" "Médecin de la Santé Publique" "Direction Régionale de la Santé Publique de l'Ariana" " " 
+"ABDELKAFI Mohamed Mondher" "Rhumatologie" "Médecin de Libre Pratique" "rue du niger" "71749090" 
+"ABDELKAFI Jamel" "Médecine générale" "Médecin de Libre Pratique" "FATNASSA - EL KHACHAM" " " 
+"ABDELKAFI KOUBAA Afifa" "Médecine générale" "Médecin de la Santé Publique" "Groupement de santé de base monastir" "73461698" 
+"ABDELKAFI AYADI Safa" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELKAFI KALLEL Istabrak" "Neurologie" "Médecin de la Santé Publique" "Hôpital des forces de sécurité de l' intérieur" " " 
+"ABDELKAFI KSIBI Molk" "Imagerie médicale" "Médecin de Libre Pratique" "POLYCLINIQUE SYPHAX CENTRE DE RADIOLOGIE" "55710818" 
+"ABDELKAFI-YANGUI Neila" "Dermatologie" "Médecin de Libre Pratique" " " "74298400" 
+
+
+
+
+
+
+
+
+
+
+"ABDELKARIM Waness" "Médecine générale" "Médecin de la Santé Publique" "Hôpital de menzel habib" " " 
+"ABDELKARIM Mohamed" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELKARIM Rim" "Médecine générale" "Résident[e]" " " " " 
+"ABDELKBIR EP CHOUCHEN Amina" "Médecine générale" "Résident[e]" " " " " 
+"ABDELKEBIR Rim" "Médecine générale" "Médecin Sans Activité" " " " " 
+"ABDELKEFI Mohamed Sofian" "Chirurgie générale" "Médecin Hospitalo-Universitaire" 
